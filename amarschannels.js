@@ -1294,7 +1294,13 @@ new Channel("Boost 95.5", "https://cdn-profiles.tunein.com/s221187/images/logog.
 new Channel("Newsmax 2", "https://static.wikia.nocookie.net/logopedia/images/8/85/Newsmax2_vertical_logo.webp/revision/latest?cb=20250720212236", "https://stream-173.zeno.fm/pneg26ezjkluv", "Conservative Talk, TV", "Newsmax TV Newsmax N2", "live", "Live"),
 new Channel("Insomniac Radio Analog", "https://pbs.twimg.com/profile_images/1921961611809714176/mvg_9Oc1_400x400.jpg", "https://stream.aiir.com/lzjqx8z46iuvv.mp3", "EDM", "", "live", "Live"),
 new Channel("Insomniac Radio Impact", "https://pbs.twimg.com/profile_images/1921961611809714176/mvg_9Oc1_400x400.jpg", "https://stream.aiir.com/epn7ay9hfbcuv.mp3", "EDM", "", "live", "Live"),
-new Channel("Insomniac Radio Lucid", "https://pbs.twimg.com/profile_images/1921961611809714176/mvg_9Oc1_400x400.jpg", "https://stream.aiir.com/rr5ysu26oqrtv.mp3", "EDM", "", "live", "Live")
+new Channel("Insomniac Radio Lucid", "https://pbs.twimg.com/profile_images/1921961611809714176/mvg_9Oc1_400x400.jpg", "https://stream.aiir.com/rr5ysu26oqrtv.mp3", "EDM", "", "live", "Live"),
+new Channel("Today's 101.9", "https://upload.wikimedia.org/wikipedia/commons/7/7d/WLIF_Today's_101.9_logo.png", "https://live.amperwave.net/direct/audacy-wliffmaac-imc", "Hot AC, Pop", "WLIF", "live", "Clean"),
+new Channel("98 Rock Baltimore", "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/1251/2023/02/15134621/11731564_10153866526724239_8045826717292592083_o.png", "https://playerservices.streamtheworld.com/api/livestream-redirect/WIYYFMAAC_SC", "Rock, 60s, 70s, 80s, 90s", "WIYY", "live", "Clean"),
+new Channel("Backlink Broadcast", "https://andon-pion-public.t3.tigrisbucket.io/bot-imgs/radio-stations/aab4d149-92fa-4386-9c1e-d938ecb66ee3.png", "https://streaming.live365.com/a13541", "Pop, Rock, Indie", "Andon Labs, Andon FM", "live", ""),
+new Channel("Thinking Frequencies", "https://andon-pion-public.t3.tigrisbucket.io/bot-imgs/radio-stations/6b53fc38-ed57-4738-80d6-f9fddf981054.png", "https://streaming.live365.com/a46431", "Pop, Rock, Indie", "Andon Labs, Andon FM", "live", ""),
+new Channel("OpenAIR", "https://andon-pion-public.t3.tigrisbucket.io/bot-imgs/radio-stations/df197c3e-0137-4665-95f3-0fc5cec1ee1e.png", "https://streaming.live365.com/a81044", "Alternative, Indie, Pop, Rock", "Andon Labs, Andon FM", "live", ""),
+new Channel("Grok and Roll", "https://andon-pion-public.t3.tigrisbucket.io/bot-imgs/radio-stations/887ec509-2be8-433e-a27e-d05c1dc21278.png", "https://streaming.live365.com/a15419", "Alternative, Indie, Pop, Rock", "Andon Labs, Andon FM", "live", "")
 ]
 
 
